@@ -56,7 +56,7 @@ I'm also learning Three.js and WebGPU, and designing and 3D printing my own part
 
 **Architecture.** I'm spending more of my time on the decisions behind the code: how to structure a project, what to keep simple, and how a choice will hold up as the project grows.
 
-**Building with AI.** I'm exploring how far I can take an idea when I work with AI. For the prism at the top of this page, I decided what it should be: light that bends the way real light does, with one ray for each area of my work. The AI wrote most of the drawing code, and I directed it, checked the result, and sent it back until it was right. I've also been reading about AI welfare.
+**Building with AI.** I'm exploring how far I can take an idea with AI. For example, I chose to depict the prism at the top of this page with light bending as it does in reality, using one ray for each area of my work. AI wrote most of the drawing code; I guided it, reviewed the results, and requested revisions until I thought it was good enough. I've also been reading about AI welfare.
 
 If you're working on any of this too, I'd be happy to chat.
 
@@ -75,7 +75,7 @@ Measured from the repositories I worked on in the last 12 months. Most of them a
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_narrow_dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_wide_dark.svg">
-  <img src="https://raw.githubusercontent.com/pravton/pravton/output/snake_wide_light.svg" width="100%" alt="A rainbow snake eats its way through my GitHub contribution calendar.">
+  <img src="https://raw.githubusercontent.com/pravton/pravton/output/snake_wide_light.svg" width="100%" alt="A rainbow snake eats its way through my GitHub contribution calendar. The count includes private work and contributions made by my AI agents.">
 </picture>
 
 ## What do you think?

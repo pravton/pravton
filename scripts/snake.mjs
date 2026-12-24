@@ -74,7 +74,7 @@ function draw(t, layout) {
   const cells = wide ? grid : grid.slice(-22);
   const W = wide ? 900 : 400, M = wide ? 40 : 22;
   const P = (W - 2 * M) / cells.length, C = P * 0.8, top = wide ? 30 : 26;
-  const H = Math.round(top + ROWS * P + (wide ? 46 : 62));
+  const H = Math.round(top + ROWS * P + (wide ? 46 : 82));
   const { path, eaten } = route(cells);
   const steps = path.length - 1, dur = (steps * 0.085).toFixed(1), HOLD = 0.985;
   const px = (x) => (M + x * P + C / 2).toFixed(1), py = (y) => (top + y * P + C / 2).toFixed(1);
@@ -97,9 +97,9 @@ function draw(t, layout) {
   });
   const y1 = Math.round(top + ROWS * P + (wide ? 26 : 26));
   const note = wide
-    ? `<text x="${M}" y="${y1}" class="n">${total} contributions <tspan class="m">in the last year, private work included</tspan></text>`
-    : `<text x="${M}" y="${y1}" class="n">${total} contributions</text><text x="${M}" y="${y1 + 21}" class="m">in the last year. The grid shows the last 5 months.</text>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="A rainbow snake eats its way through my GitHub contribution calendar. ${total} contributions in the last year.">
+    ? `<text x="${M}" y="${y1}" class="n">${total} contributions <tspan class="m">in the last year, including private work and my AI agents</tspan></text>`
+    : `<text x="${M}" y="${y1}" class="n">${total} contributions</text><text x="${M}" y="${y1 + 21}" class="m">in the last year, including private work</text><text x="${M}" y="${y1 + 41}" class="m">and my AI agents. Grid: the last 5 months.</text>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="A rainbow snake eats its way through my GitHub contribution calendar. ${total} contributions in the last year, including private work and contributions made by my AI agents.">
   <style>
     text{font-family:${SANS}}.n{font-size:15px;font-weight:600;fill:${t.ink}}.m{font-size:${wide ? 15 : 14}px;font-weight:400;fill:${t.muted}}
     .c{width:${C.toFixed(1)}px;height:${C.toFixed(1)}px;rx:${(C * 0.22).toFixed(1)}px}
