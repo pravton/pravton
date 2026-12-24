@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" width="340" height="193" role="img" aria-label="A small floating panel with counts for pull requests, reviews and issues, above a list of pull requests with their checks.">
+  <defs>
+    <style>
+      text{font-family:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+      
+      .run{animation:run 8s steps(1,end) infinite}.done{animation:done 8s steps(1,end) infinite}
+      .spin{animation:spin 1.2s linear infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes run{0%{opacity:1}50%,100%{opacity:0}}@keyframes done{0%{opacity:0}50%,100%{opacity:1}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+    <radialGradient id="g" cx=".5" cy="1.05" r=".85"><stop offset="0" stop-color="#4a50e0" stop-opacity=".22"/><stop offset="1" stop-color="#4a50e0" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect x="1" y="1" width="418" height="218" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)"><rect width="420" height="220" fill="#f8f8fb"/><rect width="420" height="220" fill="url(#g)"/>
+  
+  <rect x="28" y="44" width="364" height="230" rx="10" fill="#e9e9f3" opacity=".7"/>
+  <rect x="78" y="18" width="264" height="230" rx="14" fill="#ffffff" stroke="#d0d0de" stroke-width="1.500"/>
+  <circle cx="98" cy="34" r="4" fill="#d92d3a"/><circle cx="111" cy="34" r="4" fill="#c79200"/><circle cx="124" cy="34" r="4" fill="#14904a"/>
+  <rect x="90" y="48" width="76" height="50" rx="8" fill="#4a50e0" opacity=".14"/><text x="128" y="72" font-size="20" font-weight="700" text-anchor="middle" fill="#4a50e0">4</text><text x="128" y="90" font-size="13" text-anchor="middle" fill="#6a6a7e">PRs</text><rect x="172" y="48" width="76" height="50" rx="8" fill="#d9620b" opacity=".14"/><text x="210" y="72" font-size="20" font-weight="700" text-anchor="middle" fill="#d9620b">2</text><text x="210" y="90" font-size="13" text-anchor="middle" fill="#6a6a7e">Review</text><rect x="254" y="48" width="76" height="50" rx="8" fill="#14904a" opacity=".14"/><text x="292" y="72" font-size="20" font-weight="700" text-anchor="middle" fill="#14904a">7</text><text x="292" y="90" font-size="13" text-anchor="middle" fill="#6a6a7e">Issues</text>
+  <circle cx="102" cy="122" r="5" fill="none" stroke="#14904a" stroke-width="2.500"/><rect x="118" y="113" width="130" height="7" rx="3.500" fill="#14141f" opacity=".8"/><rect x="118" y="126" width="71.5" height="5" rx="2.500" fill="#6a6a7e" opacity=".6"/><circle cx="318" cy="122" r="9" fill="#14904a"/><path d="M313.500 122 l3.200 3.400 l6 -6.500" fill="none" stroke="#f8f8fb" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="102" cy="156" r="5" fill="none" stroke="#14904a" stroke-width="2.500"/><rect x="118" y="147" width="160" height="7" rx="3.500" fill="#14141f" opacity=".8"/><rect x="118" y="160" width="88" height="5" rx="2.500" fill="#6a6a7e" opacity=".6"/><g class="run"><circle cx="318" cy="156" r="8" fill="none" stroke="#c79200" stroke-width="3" stroke-dasharray="34 17" class="spin"/></g><g class="done" opacity="0"><circle cx="318" cy="156" r="9" fill="#14904a"/><path d="M313.500 156 l3.200 3.400 l6 -6.500" fill="none" stroke="#f8f8fb" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <circle cx="102" cy="190" r="5" fill="none" stroke="#14904a" stroke-width="2.500"/><rect x="118" y="181" width="110" height="7" rx="3.500" fill="#14141f" opacity=".8"/><rect x="118" y="194" width="60.50000000000001" height="5" rx="2.500" fill="#6a6a7e" opacity=".6"/><circle cx="318" cy="190" r="9" fill="#14904a"/><path d="M313.500 190 l3.200 3.400 l6 -6.500" fill="none" stroke="#f8f8fb" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="418" height="218" rx="14" fill="none" stroke="#d0d0de"/>
+</svg>

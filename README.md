@@ -9,28 +9,28 @@ Hi, I'm Clinton. I'm a full stack developer and UI engineer based in Canada. I b
 ## Things I've made
 
 <p>
-<a href="https://github.com/pravton/bottle-feed-logger"><picture><source media="(max-width: 1099px)" srcset="./assets/project_bottle_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_bottle_dark.svg"><img src="./assets/project_bottle_light.svg" align="left" alt="Illustration: a bottle on a weighing stand, with its weight falling as it empties"></picture></a>
+<a href="https://github.com/pravton/bottle-feed-logger"><picture><source media="(max-width: 1099px)" srcset="./assets/project_bottle_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_bottle_beside_dark.svg"><img src="./assets/project_bottle_beside_light.svg" align="left" alt="Illustration: a bottle on a weighing stand, with its weight falling as it empties"></picture></a>
 <b><a href="https://github.com/pravton/bottle-feed-logger">Bottle feed logger</a></b> · open source<br/>
 A stand that weighs my baby's bottle and logs each feed to Notion. ESP32, a load cell, and a 3D printed base. <a href="https://buildlog.pravton.com/projects/bottle-feed-logger">Read the build</a>.
 </p>
 <br clear="all"/>
 
 <p>
-<a href="https://github.com/pravton/gitbar"><picture><source media="(max-width: 1099px)" srcset="./assets/project_gitbar_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_gitbar_dark.svg"><img src="./assets/project_gitbar_light.svg" align="left" alt="Illustration: a floating panel listing pull requests and their checks"></picture></a>
+<a href="https://github.com/pravton/gitbar"><picture><source media="(max-width: 1099px)" srcset="./assets/project_gitbar_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_gitbar_beside_dark.svg"><img src="./assets/project_gitbar_beside_light.svg" align="left" alt="Illustration: a floating panel listing pull requests and their checks"></picture></a>
 <b><a href="https://github.com/pravton/gitbar">GitBar</a></b> · open source<br/>
 A small macOS panel that floats on the desktop and shows my pull requests, reviews, and issues. Tauri, TypeScript, and Rust.
 </p>
 <br clear="all"/>
 
 <p>
-<a href="https://doodads.live"><picture><source media="(max-width: 1099px)" srcset="./assets/project_doodads_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_doodads_dark.svg"><img src="./assets/project_doodads_light.svg" align="left" alt="Illustration: a grid of small tool icons"></picture></a>
+<a href="https://doodads.live"><picture><source media="(max-width: 1099px)" srcset="./assets/project_doodads_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_doodads_beside_dark.svg"><img src="./assets/project_doodads_beside_light.svg" align="left" alt="Illustration: a grid of small tool icons"></picture></a>
 <b><a href="https://doodads.live">doodads.live</a></b> · live<br/>
 More than 40 small tools for the browser: calculators, generators, and converters. Free, with no signup.
 </p>
 <br clear="all"/>
 
 <p>
-<a href="#what-do-you-think"><picture><source media="(max-width: 1099px)" srcset="./assets/project_votes_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_votes_dark.svg"><img src="./assets/project_votes_light.svg" align="left" alt="Illustration: a README page with thumbs up and thumbs down buttons"></picture></a>
+<a href="#what-do-you-think"><picture><source media="(max-width: 1099px)" srcset="./assets/project_votes_stacked.svg"><source media="(prefers-color-scheme: dark)" srcset="./assets/project_votes_beside_dark.svg"><img src="./assets/project_votes_beside_light.svg" align="left" alt="Illustration: a README page with thumbs up and thumbs down buttons"></picture></a>
 <b><a href="#what-do-you-think">README votes</a></b> · live<br/>
 A README can't run scripts, so I wrote a small service that gives this page thumbs up and thumbs down buttons.
 </p>
