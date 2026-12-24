@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="40" viewBox="0 0 118 40" role="img" aria-label="Build log">
+  <rect x="1" y="1" width="116" height="38" rx="10" fill="#8b3fd9" fill-opacity=".14" stroke="#8b3fd9" stroke-width="1.500"/>
+  <g transform="translate(24 20)"><path d="M-7 -9 H7 V9 H-7 Z M-3.500 -4 H3.500 M-3.500 0 H3.500 M-3.500 4 H1" fill="none" stroke="#8b3fd9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="42" y="25" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.500" font-weight="600" fill="#14141f">Build log</text>
+</svg>

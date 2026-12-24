@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="40" viewBox="0 0 134 40" role="img" aria-label="Not for me">
+  <rect x="1" y="1" width="132" height="38" rx="10" fill="#d92d3a" fill-opacity=".14" stroke="#d92d3a" stroke-width="1.500"/>
+  <g transform="translate(24 20)"><path d="M-11 -1 H-5 V13 H-11 Z M-3 -1 L3 -13 C7 -13 8 -9 6 -4 H12 C15 -4 16 -1 15 1 L12 11 C11.5 12.5 10 13 9 13 H-3 Z" transform="rotate(180) scale(.68)" fill="#d92d3a"/></g>
+  <text x="42" y="25" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.500" font-weight="600" fill="#14141f">Not for me</text>
+</svg>

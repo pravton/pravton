@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" width="100%" role="img" aria-label="A baby bottle on a weighing stand. The weight curve falls as the bottle empties, then the feed is logged.">
+  <defs>
+    <style>
+      text{font-family:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+      
+      .milk{animation:drain 9s ease-in-out infinite}
+      .dot{animation:move 9s linear infinite;offset-path:path('M214 62 H236 C262 62 268 84 290 92 S326 120 344 128 S366 140 386 140')}
+      .ok{animation:ok 9s ease-out infinite}
+      @keyframes drain{0%,10%{transform:translateY(0)}62%,92%{transform:translateY(52px)}100%{transform:translateY(0)}}
+      @keyframes move{0%,6%{offset-distance:0%}66%,94%{offset-distance:100%}100%{offset-distance:0%}}
+      @keyframes ok{0%,64%{opacity:.25}70%,94%{opacity:1}100%{opacity:.25}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+    <radialGradient id="g" cx=".5" cy="1.05" r=".85"><stop offset="0" stop-color="#ff9640" stop-opacity=".22"/><stop offset="1" stop-color="#ff9640" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect x="1" y="1" width="418" height="218" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)"><rect width="420" height="220" fill="#07070c"/><rect width="420" height="220" fill="url(#g)"/>
+  
+  <clipPath id="b"><path d="M78 74 H130 Q136 74 136 82 V146 Q136 154 128 154 H80 Q72 154 72 146 V82 Q72 74 78 74 Z"/></clipPath>
+  <path d="M96 40 Q104 22 112 40 L116 54 H92 Z" fill="#ff9640" opacity=".85"/>
+  <rect x="80" y="54" width="48" height="16" rx="4" fill="#12121c" stroke="#f2f2f7" stroke-width="2"/>
+  <g clip-path="url(#b)"><g class="milk"><rect x="66" y="88" width="76" height="140" fill="#dcdce6"/></g></g>
+  <path d="M78 74 H130 Q136 74 136 82 V146 Q136 154 128 154 H80 Q72 154 72 146 V82 Q72 74 78 74 Z" fill="none" stroke="#f2f2f7" stroke-width="2.5"/>
+  <path d="M124 98 H134" stroke="#8a8aa0" stroke-width="2"/><path d="M124 112 H134" stroke="#8a8aa0" stroke-width="2"/><path d="M124 126 H134" stroke="#8a8aa0" stroke-width="2"/><path d="M124 140 H134" stroke="#8a8aa0" stroke-width="2"/>
+  <rect x="52" y="158" width="104" height="8" rx="3" fill="#8a8aa0"/>
+  <path d="M58 170 H150 L160 194 H48 Z" fill="#12121c" stroke="#f2f2f7" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="104" cy="182" r="4" fill="#ff9640"/>
+  <path d="M206 44 V156 H392" fill="none" stroke="#2e2e40" stroke-width="2"/>
+  <path d="M214 62 H236 C262 62 268 84 290 92 S326 120 344 128 S366 140 386 140 V155 H214 Z" fill="#ff9640" opacity=".12"/>
+  <path d="M214 62 H236 C262 62 268 84 290 92 S326 120 344 128 S366 140 386 140" fill="none" stroke="#ff9640" stroke-width="3" stroke-linecap="round"/>
+  <circle r="6" fill="#f2f2f7" stroke="#ff9640" stroke-width="3" class="dot"/>
+  <g class="ok"><circle cx="216" cy="183" r="9" fill="#5ee38f"/><path d="M211.500 183 l3.200 3.400 l6 -6.500" fill="none" stroke="#07070c" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/><text x="234" y="189" font-size="17" font-weight="600" fill="#f2f2f7">Feed logged</text></g>
+  </g>
+  <rect x="1" y="1" width="418" height="218" rx="14" fill="none" stroke="#2e2e40"/>
+</svg>

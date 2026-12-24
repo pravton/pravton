@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="40" viewBox="0 0 98 40" role="img" aria-label="Email">
+  <rect x="1" y="1" width="96" height="38" rx="10" fill="#c2550a" fill-opacity=".14" stroke="#c2550a" stroke-width="1.500"/>
+  <g transform="translate(24 20)"><path d="M-9 -6.500 H9 V6.500 H-9 Z M-9 -6 L0 1.500 L9 -6" fill="none" stroke="#c2550a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="42" y="25" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14.500" font-weight="600" fill="#14141f">Email</text>
+</svg>
