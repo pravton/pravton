@@ -1,6 +1,5 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banner_narrow_dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/banner_narrow_light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/banner_narrow_dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner_wide_dark.svg">
   <img src="./assets/banner_wide_light.svg" width="100%" alt="Clinton, full stack developer and UI engineer in Canada. A beam of white light passes through a prism and splits into seven areas of work: frontend, design, backend and data, architecture, motion and 3D, hardware, and AI.">
 </picture>
@@ -66,8 +65,7 @@ If you're working on any of this too, I'd be happy to chat.
 Measured from the repositories I worked on in the last 12 months. Most of them are private, so the public ones show a different mix.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack_narrow_dark.svg">
-  <source media="(max-width: 600px)" srcset="./assets/stack_narrow_light.svg">
+  <source media="(max-width: 600px)" srcset="./assets/stack_narrow_dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack_wide_dark.svg">
   <img src="./assets/stack_wide_light.svg" width="100%" alt="Languages and tools measured from 91 of my GitHub repositories over the last 12 months. Languages by share of code: TypeScript 69%, JavaScript 12%, Python 8%, Rust 4%, Dart 3%, Swift 3%. Tools by number of repositories using them: React 34, Next.js 20, Vite 12, Astro 9; Tailwind 19, Radix 11, Framer Motion 7, Three.js 5; Zod 15, Postgres 7, Prisma 6, Supabase 5; Vitest 26, Playwright 17; OpenAI SDK 8, Anthropic SDK 6, MCP SDK 5.">
 </picture>
@@ -75,8 +73,7 @@ Measured from the repositories I worked on in the last 12 months. Most of them a
 ## A year of contributions
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_narrow_dark.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_narrow_light.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_narrow_dark.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pravton/pravton/output/snake_wide_dark.svg">
   <img src="https://raw.githubusercontent.com/pravton/pravton/output/snake_wide_light.svg" width="100%" alt="A rainbow snake eats its way through my GitHub contribution calendar.">
 </picture>
