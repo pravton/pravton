@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590" width="100%" role="img" aria-label="Languages and tools measured from 91 of my GitHub repositories over the last 12 months. Languages by share of code: TypeScript 69%, JavaScript 12%, Python 8%, Rust 4%, Dart 3%, Swift 3%. Tools by number of repositories using them: React 34, Next.js 20, Vite 12, Astro 9; Tailwind 19, Radix 11, Framer Motion 7, Three.js 5; Zod 15, Postgres 7, Prisma 6, Supabase 5; Vitest 26, Playwright 17; OpenAI SDK 8, Anthropic SDK 6, MCP SDK 5.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 580" width="100%" role="img" aria-label="Languages and tools measured from 91 of my GitHub repositories over the last 12 months. Languages by share of code: TypeScript 69%, JavaScript 12%, Python 8%, Rust 4%, Dart 3%, Swift 3%. Tools by number of repositories using them: React 34, Next.js 20, Vite 12, Astro 9; Tailwind 19, Radix 11, Framer Motion 7, Three.js 5; Zod 15, Postgres 7, Prisma 6, Supabase 5; Vitest 26, Playwright 17; OpenAI SDK 8, Anthropic SDK 6, MCP SDK 5.">
   <defs>
     <style>
       text{font-family:'Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
@@ -13,7 +13,7 @@
     <linearGradient id="sweep"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <clipPath id="bar"><rect x="22" y="30" width="356" height="14"/></clipPath>
   </defs>
-  <rect x="1" y="1" width="398" height="588" rx="16" fill="#f8f8fb" stroke="#d4d4e0"/>
+  <rect x="1" y="1" width="398" height="578" rx="16" fill="#f8f8fb" stroke="#d4d4e0"/>
   <rect x="22.0" y="30" width="244.9" height="14" rx="2" fill="#d92d3a"/>
   <rect x="268.9" y="30" width="39.7" height="14" rx="2" fill="#d9620b"/>
   <rect x="310.7" y="30" width="25.0" height="14" rx="2" fill="#a87b00"/>
@@ -57,5 +57,5 @@
   <text x="22" y="506" class="n">OpenAI SDK <tspan class="m">8</tspan></text>
   <text x="200" y="506" class="n">Anthropic SDK <tspan class="m">6</tspan></text>
   <text x="22" y="529" class="n">MCP SDK <tspan class="m">5</tspan></text>
-  <text x="22" y="558" class="f">91 repositories, private ones included, December 2026.</text><text x="22" y="576" class="f">Share of code, and repositories per tool.</text>
+  <text x="22" y="560" class="f">From 91 repositories, December 2026</text>
 </svg>
