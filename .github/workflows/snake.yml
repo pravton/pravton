@@ -1,0 +1,38 @@
+# Redraws the contribution snake once a day and publishes it to the `output` branch, which the README links to.
+# The branch always holds a single commit, so the daily runs add nothing to the history of `main`.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: snake
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Draw
+        run: |
+          mkdir out
+          for try in 1 2 3; do node scripts/snake.mjs out && exit 0; sleep 20; done
+          exit 1
+      - name: Publish
+        run: |
+          cp out/*.svg "$RUNNER_TEMP"
+          git switch --orphan output
+          cp "$RUNNER_TEMP"/snake_*.svg .
+          git add snake_*.svg
+          git config user.name "Ton (agent)"
+          git config user.email "80900245+pravton@users.noreply.github.com"
+          git commit -m "Update the contribution snake"
+          git push --force origin output
